@@ -15,8 +15,8 @@
     },
     "desktop": {
       "historical": 5,
-      "current": 6,
-      "total": 11
+      "current": 7,
+      "total": 12
     },
     "excel-translator": {
       "historical": 2,
@@ -57,8 +57,8 @@
     },
     "LichAI.Desktop.exe": {
       "historical": 3,
-      "current": 4,
-      "total": 7
+      "current": 5,
+      "total": 8
     },
     "LichAI.Desktop.msi": {
       "historical": 2,
@@ -96,5 +96,5 @@
       "total": 10
     }
   },
-  "updated_at": "2026-11-29T08:46:59.778987Z"
+  "updated_at": "2026-12-04T21:48:15.802897Z"
 }
