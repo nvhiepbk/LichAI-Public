@@ -10,8 +10,8 @@
     },
     "tv": {
       "historical": 2,
-      "current": 21,
-      "total": 23
+      "current": 22,
+      "total": 24
     },
     "desktop": {
       "historical": 5,
@@ -52,8 +52,8 @@
     },
     "LichAI.TV.apk": {
       "historical": 2,
-      "current": 21,
-      "total": 23
+      "current": 22,
+      "total": 24
     },
     "LichAI.Desktop.exe": {
       "historical": 3,
@@ -96,5 +96,5 @@
       "total": 10
     }
   },
-  "updated_at": "2026-12-07T09:23:52.415653Z"
+  "updated_at": "2026-12-07T23:08:52.623488Z"
 }
