@@ -5,8 +5,8 @@
   "applications": {
     "android": {
       "historical": 2,
-      "current": 6,
-      "total": 8
+      "current": 7,
+      "total": 9
     },
     "tv": {
       "historical": 2,
@@ -47,8 +47,8 @@
   "installers": {
     "LichAI.Android.apk": {
       "historical": 2,
-      "current": 6,
-      "total": 8
+      "current": 7,
+      "total": 9
     },
     "LichAI.TV.apk": {
       "historical": 2,
@@ -96,5 +96,5 @@
       "total": 10
     }
   },
-  "updated_at": "2026-12-11T01:32:19.209554Z"
+  "updated_at": "2026-12-12T08:44:56.444557Z"
 }
