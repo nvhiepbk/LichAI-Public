@@ -10,8 +10,8 @@
     },
     "tv": {
       "historical": 2,
-      "current": 22,
-      "total": 24
+      "current": 23,
+      "total": 25
     },
     "desktop": {
       "historical": 5,
@@ -30,8 +30,8 @@
     },
     "launcher-tv": {
       "historical": 0,
-      "current": 37,
-      "total": 37
+      "current": 38,
+      "total": 38
     },
     "studio": {
       "historical": 11,
@@ -52,8 +52,8 @@
     },
     "LichAI.TV.apk": {
       "historical": 2,
-      "current": 22,
-      "total": 24
+      "current": 23,
+      "total": 25
     },
     "LichAI.Desktop.exe": {
       "historical": 3,
@@ -77,8 +77,8 @@
     },
     "LichAI-Launcher-TV.apk": {
       "historical": 0,
-      "current": 37,
-      "total": 37
+      "current": 38,
+      "total": 38
     },
     "LichAI-Studio-Windows.exe": {
       "historical": 5,
@@ -96,5 +96,5 @@
       "total": 10
     }
   },
-  "updated_at": "2026-12-22T23:26:16.990391Z"
+  "updated_at": "2026-12-23T10:55:53.614276Z"
 }
