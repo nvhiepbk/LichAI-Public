@@ -40,8 +40,8 @@
     },
     "launcher-phone": {
       "historical": 0,
-      "current": 10,
-      "total": 10
+      "current": 11,
+      "total": 11
     }
   },
   "installers": {
@@ -92,9 +92,9 @@
     },
     "LichAI-Launcher-Android.apk": {
       "historical": 0,
-      "current": 10,
-      "total": 10
+      "current": 11,
+      "total": 11
     }
   },
-  "updated_at": "2026-12-23T10:55:53.614276Z"
+  "updated_at": "2026-12-25T01:50:43.188064Z"
 }
